@@ -1,0 +1,6 @@
+-ENV=prod
+-TIMEOUT=30
++ENV=staging
++TIMEOUT=45
+LOG-LEVEL=info
++RETRY=3
